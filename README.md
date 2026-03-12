@@ -21,6 +21,8 @@ The system helps improve cybersecurity awareness and provides users with a simpl
 - HTML
 - CSS
 - JavaScript
+- Node.js
+- npm
 - Bootstrap
 
 ---
@@ -36,14 +38,56 @@ The system helps improve cybersecurity awareness and provides users with a simpl
 
 ## 🚀 How to Run the Project
 
-1. Clone the repository
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/24-amit/Phishing_Detection_System.git
 ```
-2. Open the project folder
 
-3. Run the project by opening ```index.html``` in your browser.
+### 2. Open the Project
+
+Open the project folder in **VS Code** or any IDE.
+
+### 3. Install Node.js
+
+Make sure **Node.js** is installed on your system.
+
+### 4. Setup Backend
+
+Open a terminal and navigate to the backend folder.
+
+```bash
+cd backend
+npm install
+```
+
+Start the backend server:
+
+```bash
+node server.js
+```
+
+### 5. Setup Frontend
+
+Open another terminal and navigate to the frontend folder.
+
+```bash
+cd frontend
+npm install
+```
+
+Run the frontend development server:
+
+```bash
+npm run dev
+```
+
+### 6. Access the Application
+
+After both servers are running, open the frontend URL shown in the terminal (usually something like `http://localhost:5173`) in your browser.
+
 
 ---
 
